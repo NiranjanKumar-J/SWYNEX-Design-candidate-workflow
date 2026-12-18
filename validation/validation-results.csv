@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 valid matching application records,24 valid records. CSV and JSON match.,PASS,evidence/validation-log.txt
+T02,Missing or empty input,Empty application input must be rejected,Empty application input rejected.,PASS,evidence/validation-log.txt
+T03,Constraint violation,Viewer denied and recruiter permitted,Viewer denied; recruiter permitted; closed state protected.,PASS,evidence/validation-log.txt

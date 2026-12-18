@@ -1,0 +1,25 @@
+application_id,role,status,submitted_date,reviewer_role,date_quality,can_update_status,validation_status
+APPLICATION-0001,owner,pending,Submitted Date 1,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0002,agent,pending,Submitted Date 2,viewer,synthetic_placeholder,false,schema_valid
+APPLICATION-0003,owner,pending,Submitted Date 3,viewer,synthetic_placeholder,false,schema_valid
+APPLICATION-0004,requester,closed,Submitted Date 4,recruiter,synthetic_placeholder,false,schema_valid
+APPLICATION-0005,agent,closed,Submitted Date 5,viewer,synthetic_placeholder,false,schema_valid
+APPLICATION-0006,requester,pending,Submitted Date 1,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0007,owner,closed,Submitted Date 2,recruiter,synthetic_placeholder,false,schema_valid
+APPLICATION-0008,agent,pending,Submitted Date 3,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0009,agent,pending,Submitted Date 4,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0010,requester,closed,Submitted Date 5,viewer,synthetic_placeholder,false,schema_valid
+APPLICATION-0011,agent,open,Submitted Date 1,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0012,owner,closed,Submitted Date 2,recruiter,synthetic_placeholder,false,schema_valid
+APPLICATION-0013,owner,pending,Submitted Date 3,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0014,requester,pending,Submitted Date 4,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0015,owner,open,Submitted Date 5,viewer,synthetic_placeholder,false,schema_valid
+APPLICATION-0016,owner,open,Submitted Date 1,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0017,owner,open,Submitted Date 2,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0018,requester,open,Submitted Date 3,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0019,agent,pending,Submitted Date 4,viewer,synthetic_placeholder,false,schema_valid
+APPLICATION-0020,requester,open,Submitted Date 5,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0021,agent,pending,Submitted Date 1,viewer,synthetic_placeholder,false,schema_valid
+APPLICATION-0022,owner,open,Submitted Date 2,recruiter,synthetic_placeholder,true,schema_valid
+APPLICATION-0023,agent,open,Submitted Date 3,viewer,synthetic_placeholder,false,schema_valid
+APPLICATION-0024,owner,open,Submitted Date 4,viewer,synthetic_placeholder,false,schema_valid

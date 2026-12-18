@@ -1,0 +1,11 @@
+transition_id,actor,current_status,next_status,permission,reason
+TR01,candidate,none,pending,allow,Submit new application
+TR02,recruiter,pending,open,allow,Begin application review
+TR03,recruiter,open,closed,allow,Finalize recruitment decision
+TR04,recruiter,pending,closed,allow,Reject application during screening
+TR05,viewer,pending,open,deny,Read-only access
+TR06,viewer,open,closed,deny,Read-only access
+TR07,candidate,pending,closed,deny,Cannot finalize recruitment decision
+TR08,candidate,pending,open,deny,Cannot initiate recruiter review
+TR09,recruiter,closed,open,deny,Closed application is final
+TR10,recruiter,closed,pending,deny,Closed application is final

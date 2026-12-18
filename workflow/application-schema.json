@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recruitment Portal Application Schema",
+  "description": "Schema for fictional recruitment application records supplied by SWYNEX Technologies.",
+  "type": "object",
+  "properties": {
+    "application_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Synthetic application identifier preserved as text."
+    },
+    "role": {
+      "type": "string",
+      "enum": ["owner", "agent", "requester"],
+      "description": "Original fictional role values."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "open", "closed"],
+      "description": "Application workflow status."
+    },
+    "submitted_date": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Original submission date value. Practice data contains placeholder text instead of ISO dates."
+    },
+    "reviewer_role": {
+      "type": "string",
+      "enum": ["recruiter", "viewer"],
+      "description": "Role assigned to the application reviewer."
+    }
+  },
+  "required": [
+    "application_id",
+    "role",
+    "status",
+    "submitted_date",
+    "reviewer_role"
+  ],
+  "additionalProperties": false
+}

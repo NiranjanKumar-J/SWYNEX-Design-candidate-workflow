@@ -1,0 +1,8 @@
+T01: PASS - 24 valid records. CSV and JSON match.
+T02: PASS - Empty application input rejected.
+T03: PASS - Viewer denied; recruiter permitted; closed state protected.
+Processed records: 24
+Synthetic date placeholders: 24
+Original input records preserved.
+Tests passed: 3/3
+Tests failed: 0
